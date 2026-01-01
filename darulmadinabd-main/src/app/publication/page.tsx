@@ -72,7 +72,7 @@ const PublicationPage = () => {
                 <div className="aspect-video">
                   <iframe
                     className="w-full h-full rounded-2xl"
-                    src="https://www.youtube.com/embed/dGHR5jE1CAk"
+                    src=""
                     title="Islamic Publications Video"
                     frameBorder="0"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
